@@ -18,6 +18,23 @@ I'm not a professional developer. I often work with AI coding assistants to turn
 | [**Forge Notebook**](https://github.com/sca-285/sd-forge-notebook) | A lightweight notebook for jotting things down inside a Forge-family interface. |
 | [**Lobe Theme Redux**](https://github.com/sca-285/sd-webui-lobe-theme-redux) | An attempt to customize the look and feel of the WebUI workspace. |
 
+<table>
+<tr>
+<td align="center" valign="top"><a href="https://github.com/sca-285/sd-webui-prompt-vault"><img src="https://raw.githubusercontent.com/sca-285/sd-webui-prompt-vault/main/docs/vault-tab.webp" width="270" alt="Prompt Vault"></a><br><b>Prompt Vault</b></td>
+<td align="center" valign="top"><a href="https://github.com/sca-285/sd-webui-lobe-theme-redux"><img src="https://raw.githubusercontent.com/sca-285/sd-webui-lobe-theme-redux/main/docs/redux/hero-dark.webp" width="270" alt="Lobe Theme Redux"></a><br><b>Lobe Theme Redux</b></td>
+<td align="center" valign="top"><a href="https://github.com/sca-285/sd-forge-notebook"><img src="https://raw.githubusercontent.com/sca-285/sd-forge-notebook/main/docs/markdown.webp" width="270" alt="Forge Notebook"></a><br><b>Forge Notebook</b></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center" valign="top"><a href="https://github.com/sca-285/sd-forge-optical-realism"><img src="https://raw.githubusercontent.com/sca-285/sd-forge-optical-realism/main/docs/panel.webp" width="200" alt="Optical Realism"></a><br><b>Optical Realism</b></td>
+<td align="center" valign="top"><a href="https://github.com/sca-285/sd-webui-digital-mastering"><img src="https://raw.githubusercontent.com/sca-285/sd-webui-digital-mastering/main/docs/panel.webp" width="200" alt="Digital Mastering"></a><br><b>Digital Mastering</b></td>
+<td align="center" valign="top"><a href="https://github.com/sca-285/sd-forge-auto-color-corrector"><img src="https://raw.githubusercontent.com/sca-285/sd-forge-auto-color-corrector/main/docs/panel.webp" width="200" alt="Auto Color Corrector"></a><br><b>Auto Color Corrector</b></td>
+<td align="center" valign="top"><a href="https://github.com/sca-285/sd-kitchen-samplers"><img src="https://raw.githubusercontent.com/sca-285/sd-kitchen-samplers/main/docs/dropdowns.webp" width="200" alt="Kitchen Samplers"></a><br><b>Kitchen Samplers</b></td>
+</tr>
+</table>
+
 ## I'm exploring
 
 - AI image generation and the Stable Diffusion / Forge ecosystem
